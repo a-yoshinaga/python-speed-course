@@ -1,0 +1,7 @@
+.DS_Store
+*.py[cod]
+__pycache__/
+claude/
+stripe/
+hello.py
+design.md
